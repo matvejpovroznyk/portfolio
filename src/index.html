@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Matvej Povroznyk - Portfolio</title>
+    <title>Matvej Povroznyk — Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -229,6 +229,18 @@
       <p class="footer__copyright">© 2026 Matvej Povroznyk</p>
       <a href="" class="footer__back-to-top">Back To Top ↑</a>
     </footer>
+    <script type="module">
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register(new URL("./sw.js", import.meta.url))
+          .then((reg) => {
+            console.log(`SW registered: ${reg.scope}`);
+          })
+          .catch((err) => {
+            console.error(`Registration failed: ${err}`);
+          });
+      }
+    </script>
     <script src="./js/script.js"></script>
   </body>
 </html>
