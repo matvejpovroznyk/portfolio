@@ -32,12 +32,20 @@
       </defs>
     </svg>
     <header class="container header">
-      <p class="header__name">Matvej Povroznyk</p>
-      <button class="header__menu-button" type="button">
-        <svg style="color: #fff">
-          <use href="#icon-sidemenu"></use>
-        </svg>
-      </button>
+      <nav class="header__nav">
+        <p class="header__nav-logo header__name">Matvej Povroznyk</p>
+        <ul class="header__nav-list nav__list">
+          <li class="nav__list-item"><a href="#about" class="header__link nav__item-link">About</a></li>
+          <li class="nav__list-item"><a href="#projects" class="header__link nav__item-link">Projects</a></li>
+          <li class="nav__list-item"><a href="#skills" class="header__link nav__item-link">Skills</a></li>
+          <li class="nav__list-item"><a href="#contact" class="header__link nav__item-link">Contact</a></li>
+        </ul>
+        <button class="header__menu-button" type="button">
+          <svg style="color: #fff">
+            <use href="#icon-sidemenu"></use>
+          </svg>
+        </button>
+      </nav>
     </header>
     <main>
       <section class="hero">
@@ -92,7 +100,7 @@
           </div>
         </div>
       </section>
-      <section class="container about-me">
+      <section class="container about-me" id="about">
         <div class="about-me__text">
           <p class="about-me__pre-title section-count">01</p>
           <h2 class="about-me__title">About me</h2>
@@ -125,7 +133,7 @@
           </li>
         </ul>
       </section>
-      <section class="projects">
+      <section class="projects" id="projects">
         <div class="container">
           <div class="projects__text">
             <p class="projects__pre-title section-count">02</p>
@@ -185,7 +193,7 @@
           <a href="#" class="projects__link">View all projects ➜</a>
         </div>
       </section>
-      <section class="skills">
+      <section class="skills" id="skills">
         <div class="container">
           <div class="skills__text">
             <p class="skills__pre-title section-count">03</p>
@@ -204,7 +212,7 @@
           </ul>
         </div>
       </section>
-      <section class="container contacts">
+      <section class="container contacts" id="contact">
         <div class="contacts__text">
           <p class="contacts__pre-title section-count">04</p>
           <p class="contacts__title">Contacts</p>

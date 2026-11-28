@@ -5,6 +5,10 @@
     font-weight: 600;
     font-size: 24px;
     color: $color-text;
+
+    @media (min-width: 768px) {
+      font-size: 28px;
+    }
   }
 
   &__text {
