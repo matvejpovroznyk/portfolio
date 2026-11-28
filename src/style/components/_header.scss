@@ -1,13 +1,31 @@
 .header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-
   padding: 14px 0;
-
   position: relative;
 
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    a {
+      font-size: 14px;
+      font-weight: 500;
+      color: $color-muted;
+
+      transition: color 0.3s ease-in-out;
+
+      &:hover {
+        color: $color-accent;
+      }
+    }
+  }
   &::after {
     content: "";
     @include size(100vw, 1px);
@@ -38,5 +56,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
+
+    @media (min-width: 768px) {
+      display: none;
+    }
   }
 }
