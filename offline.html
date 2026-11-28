@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang=en><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0"><meta name=theme-color content=#0B0D10><title>Matvej Povroznyk — You are offline.</title><style>*{box-sizing:border-box;margin:0;padding:0}body{isolation:isolate;color:#f0f2f5;background:radial-gradient(at 50% 42%,#171d29 0%,#0000 52%),#0b0d10;justify-content:center;align-items:center;min-height:100svh;padding:24px;font-family:Inter,system-ui,sans-serif;display:flex;position:relative;overflow-x:hidden}body:before,body:after{z-index:-1;content:"";pointer-events:none;position:fixed;inset:0}body:before{background-image:linear-gradient(#ffffff08 1px,#0000 1px),linear-gradient(90deg,#ffffff08 1px,#0000 1px);background-size:56px 56px;mask-image:radial-gradient(#000 8%,#0000 76%)}body:after{aspect-ratio:1;filter:blur(80px);background:#7c9cff0d;border-radius:50%;width:min(72vw,620px);animation:12s ease-in-out infinite alternate ambient-drift;inset:8% auto auto 50%;transform:translate(-50%)}.container{text-align:center;width:100%;max-width:520px;margin:auto}.signal-art{aspect-ratio:1;background:linear-gradient(145deg,#1a202b,#101319);border:1px solid #ffffff12;border-radius:50%;place-items:center;width:116px;margin:0 auto 28px;animation:.7s 80ms both fade-up;display:grid;position:relative;box-shadow:0 20px 70px #00000040,inset 0 1px #ffffff0a}.signal-art:before,.signal-art:after{content:"";border:1px solid #7c9cff28;border-radius:50%;animation:3.2s ease-out infinite signal-ripple;position:absolute;inset:-10px}.signal-art:after{animation-delay:1.6s}.signal-art svg{fill:none;stroke:#aab8dc;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px;filter:drop-shadow(0 0 12px #7c9cff30);width:48px;height:48px}.status{color:#a0a7b4;letter-spacing:.04em;border:1px solid #252a33;border-radius:100px;align-items:center;gap:8px;margin-bottom:32px;padding:8px 14px;font-size:13px;animation:.65s .18s both fade-up;display:inline-flex}.status-dot{background:#f0a34a;border-radius:50%;width:7px;height:7px;animation:2s ease-in-out infinite dot-pulse;box-shadow:0 0 12px #f0a34a80}h1{letter-spacing:-.045em;margin-bottom:16px;font-size:clamp(32px,7vw,48px);font-weight:700;line-height:1.15;animation:.65s .26s both fade-up}h1 span{color:#0000;background:linear-gradient(100deg,#858d9b 8%,#d2d7e1 50%,#858d9b 92%) text;display:block}p{color:#858d9b;max-width:380px;margin:0 auto 32px;font-size:15px;line-height:1.7;animation:.65s .34s both fade-up}button{color:#0b0d10;font:inherit;cursor:pointer;background:#f0f2f5;border:1px solid #fff;border-radius:10px;justify-content:center;align-items:center;gap:10px;padding:13px 24px;font-size:14px;font-weight:600;transition:background .2s,box-shadow .2s,transform .2s;animation:.65s .42s both fade-up;display:inline-flex}button:hover{background:#d5d9e0;transform:translateY(-2px);box-shadow:0 8px 28px #f0f2f526}button:active{transform:translateY(0)}button:focus-visible{outline-offset:4px;outline:3px solid #7c9cff}button svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8px;width:16px;height:16px;transition:transform .35s}button:hover svg{transform:rotate(45deg)}.footer{color:#505763;letter-spacing:.03em;margin-top:72px;font-size:12px;animation:.65s .5s both fade-up}@keyframes fade-up{0%{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}@keyframes signal-ripple{0%{opacity:.7;transform:scale(.9)}to{opacity:0;transform:scale(1.3)}}@keyframes dot-pulse{50%{box-shadow:0 0 4px #f0a34a40}}@keyframes ambient-drift{to{opacity:.55;transform:translate(-50%,12%)}}@media (width<=480px){.footer{margin-top:56px}}@media (prefers-reduced-motion:reduce){*,:before,:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}</style><body>
+    <main class=container>
+      <div class=signal-art aria-hidden=true>
+        <svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 4.2-2.7m3.6-.9A15 15 0 0 1 22 8.8"/><path d="M5 12a10 10 0 0 1 3.1-1.8m3.3-.9A10 10 0 0 1 19 12"/><path d="M8.5 15.4a5 5 0 0 1 2.1-1m3.1-.1a5 5 0 0 1 2.2 1.1M12 19h.01M3 3l18 18"/></svg>
+      </div>
+      <div class=status>
+        <span class=status-dot></span>
+        CONNECTION LOST
+      </div>
+      <h1>
+        Oops!
+        <span>You're offline.</span>
+      </h1>
+      <p>
+        It looks like you've lost your internet connection. Check your network
+        and try again.
+      </p>
+
+      <button type=button onclick=window.location.reload()>
+        Try again
+        <svg aria-hidden=true viewBox="0 0 24 24"><path d="M20 7v5h-5M4.9 16a8 8 0 0 0 13.2 2l1.9-2M4 12a8 8 0 0 1 13.3-5.9L20 8"/></svg>
+      </button>
+      <div class=footer>© 2026 Matvej Povroznyk</div>
+    </main>
+  
+
