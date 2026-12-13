@@ -4,7 +4,7 @@ import './App.css'
 
 const App = function () {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/portfolio">
       <Routes>
         <Route path="/" element={<Navigate to="/home" replace />} />
         <Route path="/home" element={<Home/>}></Route>
