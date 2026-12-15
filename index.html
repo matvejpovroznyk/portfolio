@@ -7,5 +7,12 @@
   </head>
   <body id="root">
     <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register(`./sw.js`);
+        });
+      }
+    </script>
   </body>
 </html>
