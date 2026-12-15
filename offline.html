@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matvej Povroznyk - OFFLINE</title>
+    <style>
+      .container {
+        width: 288px;
+        margin-inline: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <p>Matvej Povroznyk</p>
+      </header>
+      <img src="/assets/offline.svg" alt="Offline" />
+      <h1>You're offline</h1>
+      <p>
+        We couldn’t reach the network. Check your connection and try again —
+        pages you’ve already opened may still be available.
+      </p>
+      <button id="try-again-btn">Try again.</button>
+      <button id="home-btn">Go to home</button>
+      <footer>© 2026 Matvej Povroznyk</footer>
+    </div>
+    <script>
+      const handleTryAgainClick = () => window.location.reload();
+      const handleHomeClick = () => (window.location.href = "./");
+      document
+        .getElementById("try-again-btn")
+        .addEventListener(`click`, () => handleTryAgainClick());
+      document
+        .getElementById("home-btn")
+        .addEventListener(`click`, () => handleHomeClick());
+    </script>
+  </body>
+</html>

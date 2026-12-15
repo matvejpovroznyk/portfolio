@@ -4,9 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Matvej Povroznyk - Portfolio</title>
-    <script type="module" crossorigin src="./assets/index-4BQyHpDE.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DKAKruk7.css">
+    <script type="module" crossorigin src="./assets/index-D3zOKWUB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BD5skaYK.css">
   </head>
   <body id="root">
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register(`./sw.js`);
+        });
+      }
+    </script>
   </body>
 </html>
