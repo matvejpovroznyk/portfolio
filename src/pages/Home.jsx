@@ -1,11 +1,11 @@
-import Header from "../components/Header/Header";
-import Hero from "../components/home/Hero";
-import About from "../components/home/About/About";
-import Projects from "../components/home/Projects";
-import Skills from "../components/home/Skills";
-import Articles from "../components/home/Articles/Articles"
-import Contacts from "../components/home/Contacts"
-import Footer from "../components/Footer/Footer"
+import Header from "../components/Header/Header.jsx";
+import Hero from "../components/home/Hero/Hero.jsx";
+import About from "../components/home/About/About.jsx";
+import Projects from "../components/home/Projects/Projects.jsx";
+import Skills from "../components/home/Skills/Skills.jsx";
+import Articles from "../components/home/Articles/Articles.jsx"
+import Contacts from "../components/home/Contacts/Contacts.jsx"
+import Footer from "../components/Footer/Footer.jsx"
 
 const Home = function () {
   return (

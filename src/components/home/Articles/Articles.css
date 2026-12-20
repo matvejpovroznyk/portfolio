@@ -1,0 +1,52 @@
+.latest-articles__pretitle {
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 8%;
+  color: var(--color-accent);
+}
+
+.latest-articles__title {
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.latest-article__cover p,
+.latest-article__meta p,
+.latest-article__tag {
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.latest-article__cover p,
+.latest-article__category,
+.latest-article__tag {
+  font-weight: 500;
+}
+
+.latest-article__category,
+.latest-article__read-article,
+.latest-articles__read-all-articles {
+  color: var(--color-accent);
+}
+
+.latest-article__title {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+
+.latest-article__excerpt {
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.latest-article__read-article,
+.latest-articles__read-all-articles {
+  font-weight: 600;
+}
+
+.latest-articles__read-all-articles {
+  font-size: 15px;
+}

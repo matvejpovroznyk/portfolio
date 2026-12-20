@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { supabase } from "../../utils/supabase";
+import { supabase } from "../../../utils/supabase";
 
 import './Projects.css'
 
@@ -58,7 +58,9 @@ const Projects = function () {
         {projects.map((project) => {
           return (
             <li className={"project project--" + project.id} key={project.id}>
-              <div className="project__preview">Project preview</div>
+              <div className="project__preview">
+                <p>Project preview</p>
+              </div>
               <h3 className="project__name">{project.name}</h3>
               <p className="project__desc">{project.description}</p>
               <ul className="project__techs">

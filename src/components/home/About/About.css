@@ -1,0 +1,28 @@
+.about__pre-title {
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 8%;
+  color: var(--color-accent);
+}
+
+.about__title {
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.about__desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.about__highlight p {
+  color: var(--color-muted);
+}
+
+.about__highlight p:first-child {
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--color-accent);
+}

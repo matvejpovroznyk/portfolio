@@ -1,5 +1,5 @@
 import { Link as RouterLink } from 'react-router-dom';
-import menuIcon from '../assets/menu-icon.svg'
+import menuIcon from '../../assets/menu-icon.svg'
 
 import './Header.css'
 

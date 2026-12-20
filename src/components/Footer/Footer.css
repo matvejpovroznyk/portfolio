@@ -1,0 +1,35 @@
+.footer__logo {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+.footer__desc {
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.footer__pages-title,
+.footer__sections-title {
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 8%;
+  color: var(--color-muted);
+}
+
+.footer__page-item,
+.footer__section-item {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.footer__copyright {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.footer__to-top {
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--color-accent);
+}
