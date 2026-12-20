@@ -1,0 +1,44 @@
+.hero__photo-placeholder p,
+.hero__pre-title {
+  font-weight: 500;
+}
+
+.hero__photo-placeholder p,
+.hero__desc {
+  color: var(--color-muted);
+}
+
+.hero__pre-title {
+  color: var(--color-accent);
+}
+
+.hero__title {
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+.hero__subtitle {
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.hero__desc {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.hero__view-projects-btn,
+.hero__contact-btn {
+  font-weight: 600;
+}
+
+.hero__view-projects-btn {
+  color: var(--color-onAccent);
+}
+
+.hero__contact-btn {
+  color: var(--color-text);
+}

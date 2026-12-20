@@ -1,0 +1,45 @@
+.contacts__pretitle,
+.contact__link {
+  color: var(--color-accent);
+}
+
+.contacts__title,
+.contact__contact {
+  color: var(--color-text);
+}
+
+.contacts__subtitle,
+.contact__type {
+  color: var(--color-muted);
+}
+
+.contacts__pretitle {
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 8%;
+}
+
+.contacts__title {
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.contacts__subtitle {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.contact__type {
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.contact__contact {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.contact__link {
+  font-weight: 500;
+  font-size: 18px;
+}

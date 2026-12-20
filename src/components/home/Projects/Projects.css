@@ -1,0 +1,54 @@
+.projects__pretitle,
+.project__preview p,
+.project__tech,
+.project__btn {
+  font-weight: 500;
+}
+
+.projects__pretitle {
+  font-size: 13px;
+  letter-spacing: 8%;
+  color: var(--color-accent);
+}
+
+.projects__title,
+.project__name,
+.projects__view-all-projects {
+  font-weight: 600;
+}
+
+.projects__title,
+.project__name,
+.project__btn {
+  color: var(--color-text);
+}
+
+.projects__title {
+  font-size: 24px;
+}
+
+.project__preview p {
+  font-size: 13px;
+}
+
+.project__preview p,
+.project__tech {
+  color: var(--color-muted);
+}
+
+.project__name {
+  font-size: 18px;
+}
+
+.project__desc {
+  line-height: 1.6;
+}
+
+.project__tech {
+  font-size: 12px;
+}
+
+.projects__view-all-projects {
+  font-size: 15px;
+  color: var(--color-accent);
+}

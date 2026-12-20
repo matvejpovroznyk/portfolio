@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { supabase } from "../../utils/supabase";
+import { supabase } from "../../../utils/supabase";
 
-import './Hero.css'
+import "./Hero.css";
 
 const Hero = function () {
   const [avatarUrl, setAvatarUrl] = useState(null);
@@ -37,17 +37,19 @@ const Hero = function () {
             onError={() => setPhotoError(true)}
           />
         ) : (
-          "Photo"
+          <p>Photo</p>
         )}
       </div>
 
-      <p className="hero__pre-title">Hi, I'm</p>
-      <h1 className="hero__title">Matvej Povroznyk</h1>
-      <p className="hero__subtitle">Frontend Developer</p>
-      <p className="hero__desc">
-        I build clean, user-friendly interfaces. Here you’ll find my projects,
-        skills and ways to get in touch.
-      </p>
+      <hgroup>
+        <p className="hero__pre-title">Hi, I'm</p>
+        <h1 className="hero__title">Matvej Povroznyk</h1>
+        <p className="hero__subtitle">Frontend Developer</p>
+        <p className="hero__desc">
+          I build clean, user-friendly interfaces. Here you’ll find my projects,
+          skills and ways to get in touch.
+        </p>
+      </hgroup>
 
       <div className="hero__buttons">
         <button className="hero__view-projects-btn">View Projects</button>

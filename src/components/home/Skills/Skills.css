@@ -1,0 +1,22 @@
+.skills__pretitle {
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 8%;
+  color: var(--color-accent);
+}
+
+.skills__title {
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.skill,
+.skill--available {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.skill--coming-soon {
+  color: var(--color-muted);
+}

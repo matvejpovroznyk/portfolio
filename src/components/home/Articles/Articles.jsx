@@ -74,7 +74,7 @@ const Articles = function () {
                       onError={() => setPhotoError(true)}
                     />
                   ) : (
-                    "Demo Cover"
+                    <p>Demo Cover</p>
                   )}
                 </div>
 
@@ -84,20 +84,22 @@ const Articles = function () {
                       {article.category}
                     </span>
 
-                    <time dateTime={article.published_at}>
-                      {new Date(article.published_at).toLocaleDateString(
-                        "en-US",
-                        {
-                          day: "numeric",
-                          month: "short",
-                          year: "numeric",
-                        },
-                      )}
-                    </time>
-                    <span className="dot">•</span>
-                    <span className="latest-article__read-time">
-                      {article.read_time} read
-                    </span>
+                    <p>
+                      <time dateTime={article.published_at}>
+                        {new Date(article.published_at).toLocaleDateString(
+                          "en-US",
+                          {
+                            month: "short",
+                            day: "numeric",
+                            year: "numeric",
+                          },
+                        )}
+                      </time>
+                      <span className="dot"> · </span>
+                      <span className="latest-article__read-time">
+                        {article.read_time} read
+                      </span>
+                    </p>
                   </div>
 
                   <h3 className="latest-article__title">{article.title}</h3>
@@ -126,6 +128,8 @@ const Articles = function () {
           );
         })}
       </ul>
+      <a href="#" className="latest-articles__read-all-articles">Read All Articles {`->`}</a>
+      
     </section>
   );
 };
