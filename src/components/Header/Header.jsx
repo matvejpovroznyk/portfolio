@@ -1,6 +1,8 @@
 import { Link as RouterLink } from 'react-router-dom';
 import menuIcon from '../assets/menu-icon.svg'
 
+import './Header.css'
+
 const Header = function () {
     return (
         <header className="container header" id="header">

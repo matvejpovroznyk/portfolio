@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../utils/supabase";
 
+import './Skills.css'
+
 const Skills = function () {
   const [skills, setSkills] = useState([]);
   const [loading, setLoading] = useState(true);

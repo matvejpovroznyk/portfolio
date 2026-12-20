@@ -1,11 +1,11 @@
-import Header from "../components/Header";
+import Header from "../components/Header/Header";
 import Hero from "../components/home/Hero";
-import About from "../components/home/About";
+import About from "../components/home/About/About";
 import Projects from "../components/home/Projects";
 import Skills from "../components/home/Skills";
-import Articles from "../components/home/Articles"
+import Articles from "../components/home/Articles/Articles"
 import Contacts from "../components/home/Contacts"
-import Footer from "../components/Footer"
+import Footer from "../components/Footer/Footer"
 
 const Home = function () {
   return (

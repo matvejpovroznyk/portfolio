@@ -1,5 +1,7 @@
 import { Link as RouterLink } from "react-router-dom";
 
+import './Footer.css'
+
 const Footer = function () {
   return (
     <footer className="container footer">

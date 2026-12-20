@@ -1,3 +1,5 @@
+import './About.css'
+
 const About = function () {
     return (
         <section className="container about" id="about">

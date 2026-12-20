@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
-import { supabase } from "../../utils/supabase";
+import { supabase } from "../../../utils/supabase";
+
+import './Articles.css'
 
 const Articles = function () {
   const [latestArticles, setLatestArticles] = useState([]);

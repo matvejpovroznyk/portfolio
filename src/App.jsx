@@ -1,6 +1,5 @@
 import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import Home from "./pages/Home";
-import './App.css'
 
 const App = function () {
   return (

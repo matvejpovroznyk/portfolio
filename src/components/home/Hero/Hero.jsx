@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../utils/supabase";
 
+import './Hero.css'
+
 const Hero = function () {
   const [avatarUrl, setAvatarUrl] = useState(null);
   const [loading, setLoading] = useState(true);
