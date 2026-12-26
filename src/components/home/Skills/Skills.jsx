@@ -45,7 +45,7 @@ const Skills = function () {
         <p className="skills__pretitle">03</p>
       <h2 className="skills__title">Skills</h2>
       </hgroup>
-      <div className={`skills__loading `}>
+      <div className={`skills__loading ${!loading ? "is-hidden" : ""}`}>
         <div className="loader"></div>
         <p>Loading skills...</p>
       </div>
