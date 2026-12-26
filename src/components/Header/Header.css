@@ -1,14 +1,65 @@
+.header__logo,
+.header__settings-btn {
+  color: var(--color-text);
+}
+
 .header__logo {
   font-weight: 600;
   font-size: 16px;
 }
 
 .header__settings-btn {
+  padding: 9px 16px;
   font-weight: 500;
   font-size: 12px;
 }
 
-.header__logo,
-.header__settings-btn {
-  color: var(--color-text);
+.header__settings-btn,
+.header__mobile-btn {
+  background: transparent;
+  outline: none;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.header__nav {
+  display: none;
+}
+
+.header,
+.header__actions {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  justify-content: space-between;
+  padding-block: 14px;
+  position: relative;
+}
+
+.header__actions {
+  gap: 8px;
+}
+
+.header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  border-bottom: 1px solid var(--color-border);
+  transform: translateX(-50%);
+}
+
+.header__mobile-btn {
+  display: grid;
+  place-items: center;
+  padding: 8px 9px;
+}
+
+.header__mobile-btn img {
+  width: 16px;
+  height: 16px;
+  filter: brightness(0) invert(1);
 }
