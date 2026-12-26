@@ -1,14 +1,37 @@
-.hero__photo-placeholder p,
-.hero__pre-title {
-  font-weight: 500;
+.hero__photo-placeholder:has(p) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
 }
 
-.hero__photo-placeholder p,
-.hero__desc {
+.hero__photo-placeholder,
+.hero__photo-placeholder img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+
+.hero__photo-placeholder p {
+  font-weight: 500;
   color: var(--color-muted);
 }
 
+.hero {
+  padding-block: 40px;
+}
+
+.hero hgroup {
+  margin-top: 28px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
 .hero__pre-title {
+  font-weight: 500;
   color: var(--color-accent);
 }
 
@@ -28,17 +51,31 @@
 .hero__desc {
   font-size: 16px;
   line-height: 1.6;
+  color: var(--color-muted);
 }
 
-.hero__view-projects-btn,
-.hero__contact-btn {
-  font-weight: 600;
+.hero__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .hero__view-projects-btn {
+  font-weight: 600;
   color: var(--color-onAccent);
+  background-color: var(--color-accent);
+  outline: none;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 97px;
 }
 
 .hero__contact-btn {
+  font-weight: 600;
   color: var(--color-text);
+  background: transparent;
+  outline: none;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 12px 103px;
 }
