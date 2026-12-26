@@ -42,9 +42,11 @@ const Projects = function () {
   }, []);
   return (
     <section className="container projects" id="projects">
-      <p className="projects__pretitle">02</p>
+      <hgroup>
+        <p className="projects__pretitle">02</p>
       <h2 className="projects__title">Projects</h2>
-      <div className={`projects__loading ${!loading ? "is-hidden" : ""}`}>
+      </hgroup>
+      <div className={`projects__loading `}>
         <div className="loader"></div>
         <p>Loading projects...</p>
       </div>
@@ -61,8 +63,10 @@ const Projects = function () {
               <div className="project__preview">
                 <p>Project preview</p>
               </div>
-              <h3 className="project__name">{project.name}</h3>
+              <hgroup>
+                <h3 className="project__name">{project.name}</h3>
               <p className="project__desc">{project.description}</p>
+              </hgroup>
               <ul className="project__techs">
                 {project.technologies.map((tech) => (
                   <li className="project__tech" key={tech}>
