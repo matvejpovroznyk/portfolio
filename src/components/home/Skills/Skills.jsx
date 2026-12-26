@@ -41,9 +41,11 @@ const Skills = function () {
   }, []);
   return (
     <section className="container skills" id="skills">
-      <p className="skills__pretitle">03</p>
+      <hgroup>
+        <p className="skills__pretitle">03</p>
       <h2 className="skills__title">Skills</h2>
-      <div className={`skills__loading ${!loading ? "is-hidden" : ""}`}>
+      </hgroup>
+      <div className={`skills__loading `}>
         <div className="loader"></div>
         <p>Loading skills...</p>
       </div>
