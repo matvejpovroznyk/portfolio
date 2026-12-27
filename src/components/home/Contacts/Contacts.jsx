@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../../utils/supabase";
 
-import './Contacts.css'
+import "./Contacts.css";
 
 const Contacts = function () {
   const [contacts, setContacts] = useState([]);
@@ -38,8 +38,10 @@ const Contacts = function () {
 
   return (
     <section className="container contacts" id="contacts">
-      <p className="contacts__pretitle">05</p>
-      <h2 className="contacts__title">Contacts</h2>
+      <hgroup>
+        <p className="contacts__pretitle">05</p>
+        <h2 className="contacts__title">Contacts</h2>
+      </hgroup>
       <p className="contacts__subtitle">
         Have an idea or an offer? Write to me — I’ll reply as soon as I can.
       </p>
@@ -47,19 +49,28 @@ const Contacts = function () {
         <div className="loader"></div>
         <p>Loading contacts...</p>
       </div>
-      <div className={`contacts__empty ${loading || contacts.length > 0 ? "is-hidden" : ""}`}>
+      <div
+        className={`contacts__empty `}
+      >
         <p>No contacts yet</p>
         <p>Contact details will appear here once they are added.</p>
       </div>
       <ul className="contacts__list">
         {contacts.map((contact) => {
-          return <li className={`contacts__item contact contact--${contact.type}`} key={contact.id}>
-            <div className="contact__text">
-              <p className="contact__type">{contact.type}</p>
-              <p className="contact__contact">{contact.contact}</p>
-            </div>
-            <a href={contact.link} className="contact__link">↗</a>
-          </li>;
+          return (
+            <li
+              className={`contacts__item contact contact--${contact.type}`}
+              key={contact.id}
+            >
+              <div className="contact__text">
+                <p className="contact__type">{contact.type}</p>
+                <p className="contact__contact">{contact.contact}</p>
+              </div>
+              <a href={contact.link} className="contact__link">
+                ↗
+              </a>
+            </li>
+          );
         })}
       </ul>
     </section>
