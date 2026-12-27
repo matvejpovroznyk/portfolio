@@ -36,6 +36,7 @@ body {
   font-size: 14px;
   background-color: var(--color-bg);
   overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 
 ul {
