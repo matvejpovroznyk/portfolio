@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../../utils/supabase";
 
-import './Articles.css'
+import "./Articles.css";
 
 const Articles = function () {
   const [latestArticles, setLatestArticles] = useState([]);
@@ -44,8 +44,10 @@ const Articles = function () {
   }, []);
   return (
     <section className="container latest-articles" id="latest-articles">
-      <p className="latest-articles__pretitle">04</p>
-      <h2 className="latest-articles__title">Latest Articles</h2>
+      <hgroup>
+        <p className="latest-articles__pretitle">04</p>
+        <h2 className="latest-articles__title">Latest Articles</h2>
+      </hgroup>
       <div
         className={`latest-articles__loading ${!loading ? "is-hidden" : ""}`}
       >
@@ -102,9 +104,10 @@ const Articles = function () {
                     </p>
                   </div>
 
-                  <h3 className="latest-article__title">{article.title}</h3>
-
-                  <p className="latest-article__excerpt">{article.excerpt}</p>
+                  <hgroup>
+                    <h3 className="latest-article__title">{article.title}</h3>
+                    <p className="latest-article__excerpt">{article.excerpt}</p>
+                  </hgroup>
 
                   <ul className="latest-article__tags">
                     {article.tags?.map((tag) => (
@@ -128,8 +131,9 @@ const Articles = function () {
           );
         })}
       </ul>
-      <a href="#" className="latest-articles__read-all-articles">Read All Articles {`->`}</a>
-      
+      <a href="#" className="latest-articles__read-all-articles">
+        Read All Articles {`->`}
+      </a>
     </section>
   );
 };
