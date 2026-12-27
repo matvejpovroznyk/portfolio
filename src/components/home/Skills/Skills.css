@@ -74,6 +74,14 @@
   border-radius: 8px;
   outline: none;
   padding: 10px 16px;
+  transition: border-color .15s, transform .15s, color .15s;
+  cursor: pointer;
+}
+
+.skill:hover {
+  border-color: var(--color-accenthover);
+  color: var(--color-accenthover);
+  transform: translateY(-2px);
 }
 
 .skill,
