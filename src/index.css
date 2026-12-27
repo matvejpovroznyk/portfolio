@@ -48,8 +48,27 @@ a {
 }
 
 .container {
-  width: 288px;
+  width: 100%;
+  max-width: 288px;
   margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 704px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 928px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1120px;
+  }
 }
 
 .is-hidden {
