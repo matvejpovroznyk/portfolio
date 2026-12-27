@@ -22,42 +22,65 @@
   color: var(--color-text);
 }
 
+.skills__empty {
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  padding: 27px 20px;
+  place-items: center;
+  place-self: center;
+}
+
+.skills__empty p:first-child {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.skills__empty p:last-child {
+  color: var(--color-muted);
+  font-size: 10px;
+  max-width: 200px;
+  text-align: center;
+}
+
 .skills__loading {
   background-color: var(--color-surface);
   border-radius: 8px;
   display: grid;
+  gap: 12px;
+  max-width: 180px;
+  padding: 18px 30px;
   place-items: center;
   place-self: center;
-  gap: 12px;
-  padding: 18px 30px;
-  max-width: 180px;
 }
 
 .skills__loading p {
-  font-weight: 600;
+  color: var(--color-muted);
   font-size: 11px;
-  color: var(--color-muted)
+  font-weight: 600;
 }
 
 .skills__list {
-  margin-top: 28px;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+  margin-top: 28px;
 }
 
 .skill {
-  padding: 10px 16px;
   background-color: var(--color-surface);
-  outline: none;
   border: 1px solid var(--color-border);
   border-radius: 8px;
+  outline: none;
+  padding: 10px 16px;
 }
 
 .skill,
 .skill--available {
-  font-weight: 500;
   color: var(--color-text);
+  font-weight: 500;
 }
 
 .skill--coming-soon {
