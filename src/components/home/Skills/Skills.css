@@ -41,7 +41,6 @@
 .skills__empty p:last-child {
   color: var(--color-muted);
   font-size: 10px;
-  max-width: 200px;
   text-align: center;
 }
 
