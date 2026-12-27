@@ -1,6 +1,31 @@
+import { useEffect } from "react";
 import "./About.css";
 
 const About = function () {
+  useEffect(() => {
+    const highlights = document.querySelectorAll(`.about__highlight`);
+
+    highlights.forEach((highlight, index) => {
+      highlight.style.transitionDelay = `${index * 80}ms`;
+    })
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible")
+          observer.unobserve(entry.target)
+        }
+      })
+    }, {
+      threshold: 0.15
+    })
+
+    highlights.forEach((highlight) => observer.observe(highlight));
+
+    return () => observer.disconnect()
+  }, [])
+
+
   return (
     <section className="container about" id="about">
       <hgroup>

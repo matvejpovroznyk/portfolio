@@ -6,6 +6,13 @@
   display: flex;
   justify-content: space-between;
   padding: 16px 20px;
+  transition: border-color .2s ease, transform .2s ease;
+  cursor: pointer;
+}
+
+.contact:hover {
+  border-color: var(--color-accenthover);
+  transform: scale(1.03);
 }
 
 .contact__contact {
@@ -19,6 +26,7 @@
   font-size: 18px;
   font-weight: 500;
 }
+
 
 .contact__type {
   color: var(--color-muted);
