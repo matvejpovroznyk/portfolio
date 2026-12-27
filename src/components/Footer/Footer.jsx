@@ -49,9 +49,9 @@ const Footer = function () {
       </div>
       <div className="footer__footer">
         <p className="footer__copyright">© 2026 Matvej Povroznyk</p>
-        <a href="#header" className="footer__back-to-top">
+        <RouterLink to="/#header" className="footer__back-to-top">
           Back to top
-        </a>
+        </RouterLink>
       </div>
     </footer>
   );
